@@ -54,7 +54,7 @@ dev = [
 	"ruff>=0.4",
 	"pre-commit>=3.0",
 	"mypy>=1.20",
-	"types-PyYAML>=6.0",
+	"types-PyYAML>=6.0.12.20261216",
 ]
 bridge = [
 	"aiohttp>=3.9",
@@ -268,6 +268,6 @@ warn_return_any = true
 [dependency-groups]
 dev = [
     "mypy>=1.20.1",
-    "types-pyyaml>=6.0.12.20260408",
+    "types-pyyaml>=6.0.12.20261216",
     "websockets>=16.0",
 ]
