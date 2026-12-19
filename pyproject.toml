@@ -63,7 +63,7 @@ mcp = [
 	"mcp>=1.0.0",
 ]
 crawl = [
-	"DrissionPage>=4.1.1.1,<4.2",
+	"DrissionPage>=4.1.1.4,<4.2",
 	"openpyxl>=3.1",
 ]
 
